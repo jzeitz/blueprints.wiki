@@ -66,7 +66,7 @@ reference="fig:complexityCurve"}. This is my attempt to show the main
 dynamic at work.
 
 <figure id="fig:complexityCurve" data-latex-placement="ht">
-<img src="complexityCurve.png" style="width:90.0%" />
+<img src="https://github.com/jzeitz/blueprints/blob/main/img/https://github.com/jzeitz/blueprints/blob/main/img/complexityCurve.png" style="width:90.0%" />
 <figcaption>The software crisis quantified: how long it took to complete
 a program of various sizes. (Conceptual.)</figcaption>
 </figure>
@@ -175,8 +175,8 @@ of a program was not the cause of the software crisis. Instead, it was
 different, and more salient, measure of a program's complexity.
 
 <figure id="fig:dependencies" data-latex-placement="ht">
-<p><img src="highDependencies.png" style="width:45.0%" alt="image" />
-<img src="lowDependencies.png" style="width:45.0%" alt="image" /></p>
+<p><img src="https://github.com/jzeitz/blueprints/blob/main/img/highDependencies.png" style="width:45.0%" alt="image" />
+<img src="https://github.com/jzeitz/blueprints/blob/main/img/lowDependencies.png" style="width:45.0%" alt="image" /></p>
 <figcaption>Two programs, each with 35 code chunks. On the left, there
 are 230 dependencies. On the right, there are only 83. The right program
 is properly <strong>encapsulated</strong> and <strong>modular</strong>,
@@ -227,10 +227,10 @@ the most densely connected circle of the modular program -- there ain't
 many.
 
 <figure id="fig:dependencyGrowth" data-latex-placement="ht">
-<p><img src="dependencies3.png" style="width:31.0%" alt="image" /> <img
+<p><img src="https://github.com/jzeitz/blueprints/blob/main/img/dependencies3.png" style="width:31.0%" alt="image" /> <img
 src="dependencies4.png" style="width:31.0%" alt="image" /> <img
 src="dependencies5.png" style="width:31.0%" alt="image" /></p>
-<p><img src="dependencies6.png" style="width:31.0%" alt="image" /> <img
+<p><img src="https://github.com/jzeitz/blueprints/blob/main/img/dependencies6.png" style="width:31.0%" alt="image" /> <img
 src="dependencies7.png" style="width:31.0%" alt="image" /> <img
 src="dependencies8.png" style="width:31.0%" alt="image" /></p>
 <figcaption>The maximum possible number of dependencies for programs of
