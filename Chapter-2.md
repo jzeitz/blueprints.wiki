@@ -1,3 +1,20 @@
+- [[1]{.toc-section-number} The "software crisis" and
+  encapsulation](#ch:encapsulation){#toc-ch:encapsulation}
+  - [[1.1]{.toc-section-number} Ancient
+    history](#ancient-history){#toc-ancient-history}
+    - [[1.1.1]{.toc-section-number} Quantifying the
+      crisis](#quantifying-the-crisis){#toc-quantifying-the-crisis}
+  - [[1.2]{.toc-section-number} Software and
+    complexity](#software-and-complexity){#toc-software-and-complexity}
+    - [[1.2.1]{.toc-section-number} Dependencies ==
+      complexity](#dependencies-complexity){#toc-dependencies-complexity}
+  - [[1.3]{.toc-section-number}
+    Encapsulation](#encapsulation){#toc-encapsulation}
+    - [[1.3.1]{.toc-section-number} OOP's encapsulation solution: the
+      `class`](#oops-encapsulation-solution-the-class){#toc-oops-encapsulation-solution-the-class}
+  - [[1.4]{.toc-section-number} Features of
+    OOP](#features-of-oop){#toc-features-of-oop}
+  - [Postlude](#postlude){#toc-postlude}
 
 # The "software crisis" and encapsulation {#ch:encapsulation}
 
@@ -6,7 +23,7 @@ But before we take the leap into particulars, it's important to stand
 briefly at the precipice and understand why we're jumping.
 
 Our subject goes by the names Object-Oriented Analysis & Design (OOA&D)
-and Object-Oriented Programming (OOP).[^8] But what does
+and Object-Oriented Programming (OOP).[^1] But what does
 "object-oriented" even mean? What problem was it intended to solve? When
 was it invented and why?
 
@@ -61,12 +78,12 @@ ought to be easy to do in software. Right?
 I've never seen any hard data quantifying the budget overruns and delays
 that software projects faced in the 1970's, but it's possible to sketch
 it conceptually. Take a look at
-Figure [2.1](#fig:complexityCurve){reference-type="ref"
+Figure [1.1](#fig:complexityCurve){reference-type="ref"
 reference="fig:complexityCurve"}. This is my attempt to show the main
 dynamic at work.
 
 <figure id="fig:complexityCurve" data-latex-placement="ht">
-<img src="https://github.com/jzeitz/blueprints/blob/main/img/https://github.com/jzeitz/blueprints/blob/main/img/complexityCurve.png" style="width:90.0%" />
+<img src="https://github.com/jzeitz/blueprints/blob/master/complexityCurve.png" style="width:90.0%" />
 <figcaption>The software crisis quantified: how long it took to complete
 a program of various sizes. (Conceptual.)</figcaption>
 </figure>
@@ -76,12 +93,12 @@ computer program. Now complexity is devilishly difficult to quantify --
 League of Legends is more complex than Angry Birds, but by how much?
 Twice as complex? Ten times? A hundred times? I'll have a better answer
 to that in a few paragraphs, but for now, as a proxy we'll just use the
-*size* of the program, measured in **lines of code**[^9] ("LOC" or
-"KLOC."[^10])
+*size* of the program, measured in **lines of code**[^2] ("LOC" or
+"KLOC."[^3])
 
 On the $y$-axis is the corresponding amount of time it would take a
 programming team of a certain size to design, build (code), debug, and
-test the program.[^11] As with the $x$-axis, we're making all kinds of
+test the program.[^4] As with the $x$-axis, we're making all kinds of
 simplifying assumptions here: we're not worrying about exactly how many
 developers there are, how much experience they each have, what language
 they're writing in, *etc.* That's okay. The point of this exercise is
@@ -112,7 +129,7 @@ built-in limitation of the universe, like the speed of light. This
 hypothetical constant might have been called "maximum complexity,"
 meaning the greatest amount of sophistication one could build in to a
 single logical creation. That curve in
-Figure [2.1](#fig:complexityCurve){reference-type="ref"
+Figure [1.1](#fig:complexityCurve){reference-type="ref"
 reference="fig:complexityCurve"} starts to go up fast. Maybe, people
 depressingly thought, a functioning 200,000-line program isn't even
 *possible* to create? That threatened to put a damper on a lot of
@@ -175,16 +192,16 @@ of a program was not the cause of the software crisis. Instead, it was
 different, and more salient, measure of a program's complexity.
 
 <figure id="fig:dependencies" data-latex-placement="ht">
-<p><img src="https://github.com/jzeitz/blueprints/blob/main/img/highDependencies.png" style="width:45.0%" alt="image" />
-<img src="https://github.com/jzeitz/blueprints/blob/main/img/lowDependencies.png" style="width:45.0%" alt="image" /></p>
+<p><img src="https://github.com/jzeitz/blueprints/blob/master/highDependencies.png" style="width:45.0%" alt="image" />
+<img src="https://github.com/jzeitz/blueprints/blob/master/lowDependencies.png" style="width:45.0%" alt="image" /></p>
 <figcaption>Two programs, each with 35 code chunks. On the left, there
 are 230 dependencies. On the right, there are only 83. The right program
 is properly <strong>encapsulated</strong> and <strong>modular</strong>,
 whereas the left one is neither.</figcaption>
 </figure>
 
-Consider the two graphs[^12] in
-Figure [2.2](#fig:dependencies){reference-type="ref"
+Consider the two graphs[^5] in
+Figure [1.2](#fig:dependencies){reference-type="ref"
 reference="fig:dependencies"}. Imagine that each green circle represents
 one chunk of code. Each line between circles represents a dependency:
 the two chunks of code it connects rely on each other *not* to change,
@@ -227,20 +244,20 @@ the most densely connected circle of the modular program -- there ain't
 many.
 
 <figure id="fig:dependencyGrowth" data-latex-placement="ht">
-<p><img src="https://github.com/jzeitz/blueprints/blob/main/img/dependencies3.png" style="width:31.0%" alt="image" /> <img
+<p><img src="https://github.com/jzeitz/blueprints/blob/master/dependencies3.png" style="width:31.0%" alt="image" /> <img
 src="dependencies4.png" style="width:31.0%" alt="image" /> <img
 src="dependencies5.png" style="width:31.0%" alt="image" /></p>
-<p><img src="https://github.com/jzeitz/blueprints/blob/main/img/dependencies6.png" style="width:31.0%" alt="image" /> <img
+<p><img src="https://github.com/jzeitz/blueprints/blob/master/dependencies6.png" style="width:31.0%" alt="image" /> <img
 src="dependencies7.png" style="width:31.0%" alt="image" /> <img
 src="dependencies8.png" style="width:31.0%" alt="image" /></p>
 <figcaption>The maximum possible number of dependencies for programs of
 different sizes.</figcaption>
 </figure>
 
-Figure [2.3](#fig:dependencyGrowth){reference-type="ref"
+Figure [1.3](#fig:dependencyGrowth){reference-type="ref"
 reference="fig:dependencyGrowth"} quantifies this further, and in fact
 finally gives us the insight we need to understand the cause of the
-curve in Figure [2.1](#fig:complexityCurve){reference-type="ref"
+curve in Figure [1.1](#fig:complexityCurve){reference-type="ref"
 reference="fig:complexityCurve"} (on p. ). If you've taken a Discrete
 Math class, you may remember that the number of possible edges in a
 graph goes up as the *square* of the number of vertices. (Specifically,
@@ -248,7 +265,7 @@ a graph with $n$ vertices can have up to $\frac{n(n-1)}{2}$, or about
 $\frac{n^2}{2}$, edges.) So doubling the number of code chunks
 approximately *quadruples* the number of possible dependencies in the
 program. That explains why
-Figure [2.1](#fig:complexityCurve){reference-type="ref"
+Figure [1.1](#fig:complexityCurve){reference-type="ref"
 reference="fig:complexityCurve"} was **superlinear** (*i.e.*, increased
 faster than a straight line would have), and why everyone in the '70's
 was underestimating how much time it would take to write and maintain
@@ -279,7 +296,7 @@ also having to add a zillion more pesky lines. It's a way to keep a
 program's dependencies under control, so that as it grows larger, it
 doesn't also grow more brittle and bug-prone.
 
-Glance back at Figure [2.2](#fig:dependencies){reference-type="ref"
+Glance back at Figure [1.2](#fig:dependencies){reference-type="ref"
 reference="fig:dependencies"} on p. . Simply put, the right-hand program
 is employing encapsulation, and the left-hand program is not. On the
 right, each of the little clusters of tightly-knit green circles is
@@ -304,14 +321,14 @@ We'll be talking lots and lots about classes throughout this book. Every
 single line of code we write, in fact, will be part of a class. For now,
 I want you to imagine a class as being comprised of two parts: a
 **public interface** and a **private implementation**. In terms of
-Figure [2.2](#fig:dependencies){reference-type="ref"
+Figure [1.2](#fig:dependencies){reference-type="ref"
 reference="fig:dependencies"}, the public interface is the gatekeeper
 node that connects each cluster to the whole, whereas the private
 implementation is the other nodes in the cluster that hide behind the
 gatekeeper.
 
 Another way of viewing this is
-Figure [2.4](#fig:mostImportant){reference-type="ref"
+Figure [1.4](#fig:mostImportant){reference-type="ref"
 reference="fig:mostImportant"}. The concentric yellow circles represent
 a **class**, with its two components. To evoke a biology metaphor, you
 can think of the public interface as the membrane of a cell: nothing
@@ -332,9 +349,9 @@ the information other parts of the code must know in order to make use
 of the class.
 
 The right-side of the diagram is my way of drawing a connection between
-Figures  [2.2](#fig:dependencies){reference-type="ref"
+Figures  [1.2](#fig:dependencies){reference-type="ref"
 reference="fig:dependencies"} and
-[2.4](#fig:mostImportant){reference-type="ref"
+[1.4](#fig:mostImportant){reference-type="ref"
 reference="fig:mostImportant"}. Each cluster of green code chunks on
 that earlier diagram will form a **class**. The "gatekeeper" node
 through which all of the other code chunks must communicate gets mapped
@@ -432,3 +449,29 @@ won't be that way. But I felt it was important to lay some groundwork so
 that you would appreciate what problem object-oriented programming was
 intended to solve, and how through the miracle of encapsulation it did
 so. Thanks for making it through.
+
+[^1]: I'll use these two terms (and acronyms) pretty much
+    interchangeably.
+
+[^2]: I know what you're thinking, and you're right. Not all lines of
+    code are equally complex. Some of them are just variable
+    assignments, whereas others are parts of complicated loops or
+    function calls. Heck, some are just comments. Heck, some are
+    actually *blank*. While all true, this analysis is conceptual
+    anyway, and we can surely say that raw program length is at least
+    *somewhat* related to complexity. Show me a real-life ten-line
+    program that's actually more complex than a real-life
+    ten-thousand-line program and I'll change my mind.
+
+[^3]: "Lines of code" is sometimes abbreviated "LOC." Even more common
+    is the abbreviation "KLOC" for "thousands of lines of code."
+
+[^4]: Note carefully that this has nothing to do with how long the code
+    takes to *run*. We're talking about programmer-time here, not
+    CPU-time.
+
+[^5]: A **graph** in computer science terms is a data structure that
+    consists of **vertices** (or **nodes**) and **edges** (or **links**)
+    connecting them. They're often drawn with circles and lines, as
+    Figure [1.2](#fig:dependencies){reference-type="ref"
+    reference="fig:dependencies"} does.
