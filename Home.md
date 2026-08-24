@@ -1,1 +1,1 @@
-Welcome to the blueprints wiki!
+Welcome to the blueprints textbook wiki!
