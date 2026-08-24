@@ -30,7 +30,7 @@ I’ve never seen any hard data quantifying the budget overruns and delays that 
 
 <a id="fig-complexityCurve" name="fig-complexityCurve"></a>
 <figure id="fig-complexityCurve">
-  <img src="complexityCurve.png" alt="The software crisis quantified: how long it took to complete a program of various sizes. (Conceptual.)" width="720" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/complexityCurve.png" alt="The software crisis quantified: how long it took to complete a program of various sizes. (Conceptual.)" width="720" />
   <figcaption><strong>Figure 2.1: </strong>The software crisis quantified: how long it took to complete a program
 of various sizes. (Conceptual.)</figcaption>
 </figure>
@@ -86,7 +86,7 @@ Now why do I bring all this up? Because it turns out that the *length* of a prog
 
 <a id="fig-dependencies" name="fig-dependencies"></a>
 <figure id="fig-dependencies">
-  <img src="fig-dependencies-combined.png" alt="Two programs, each with 35 code chunks. On the left, there are 230 dependencies. On the right, there are only 83. The right program is properly encapsulated and modular, whereas the left one is neither." />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/fig-dependencies-combined.png" alt="Two programs, each with 35 code chunks. On the left, there are 230 dependencies. On the right, there are only 83. The right program is properly encapsulated and modular, whereas the left one is neither." />
   <figcaption><strong>Figure 2.2: </strong>Two programs, each with 35 code chunks. On the left, there are 230
 dependencies. On the right, there are only 83. The right program is
 properly <strong>encapsulated</strong> and <strong>modular</strong>,
@@ -108,14 +108,14 @@ The situation is obviously much easier with the right-hand program. Again, choos
 <figure id="fig-dependencyGrowth">
   <table><tbody>
     <tr>
-      <td><img src="dependencies3.png" alt="" width="248" /></td>
-      <td><img src="dependencies4.png" alt="" width="248" /></td>
-      <td><img src="dependencies5.png" alt="" width="248" /></td>
+      <td><img src="https://github.com/jzeitz/blueprints/raw/master/dependencies3.png" alt="" width="248" /></td>
+      <td><img src="https://github.com/jzeitz/blueprints/raw/master/dependencies4.png" alt="" width="248" /></td>
+      <td><img src="https://github.com/jzeitz/blueprints/raw/master/dependencies5.png" alt="" width="248" /></td>
     </tr>
     <tr>
-      <td><img src="dependencies6.png" alt="" width="248" /></td>
-      <td><img src="dependencies7.png" alt="" width="248" /></td>
-      <td><img src="dependencies8.png" alt="" width="248" /></td>
+      <td><img src="https://github.com/jzeitz/blueprints/raw/master/dependencies6.png" alt="" width="248" /></td>
+      <td><img src="https://github.com/jzeitz/blueprints/raw/master/dependencies7.png" alt="" width="248" /></td>
+      <td><img src="https://github.com/jzeitz/blueprints/raw/master/dependencies8.png" alt="" width="248" /></td>
     </tr>
   </tbody></table>
   <figcaption><strong>Figure 2.3: </strong>The maximum possible number of dependencies for programs of different
@@ -153,7 +153,7 @@ Another way of viewing this is Figure [2.4](#fig-mostImportant). The concentric
 
 <a id="fig-mostImportant" name="fig-mostImportant"></a>
 <figure id="fig-mostImportant">
-  <img src="mostImportant.svg" alt="Encapsulation, visualized abstractly." width="640" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/mostImportant.svg" alt="Encapsulation, visualized abstractly." width="640" />
   <figcaption><strong>Figure 2.4: </strong>Encapsulation, visualized abstractly.</figcaption>
 </figure>
 <p>&nbsp;</p>
