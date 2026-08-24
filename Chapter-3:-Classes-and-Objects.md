@@ -28,7 +28,7 @@ Figure [3.1](#fig-classObject) shows what a class, and an object, look like in 
 
 <a id="fig-classObject" name="fig-classObject"></a>
 <figure id="fig-classObject">
-  <img src="classObject.svg" alt="A class (left) and an object in UML." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/classObject.svg" alt="A class (left) and an object in UML." width="800" />
   <figcaption><strong>Figure 3.1: </strong>A class (left) and an object in UML.</figcaption>
 </figure>
 <p>&nbsp;</p>
