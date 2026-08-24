@@ -38,7 +38,7 @@ This teensy function, when it runs, produces memory contents as depicted in Figu
 
 <a id="fig-stackHeap1" name="fig-stackHeap1"></a>
 <figure id="fig-stackHeap1">
-  <img src="stackHeap1.svg" alt="The stack and the heap." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/stackHeap1.svg" alt="The stack and the heap." width="800" />
   <figcaption><strong>Figure 4.1: </strong>The stack and the heap.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -72,7 +72,7 @@ The result of executing these two lines is shown in Figure [4.3](#fig-stackHeap
 
 <a id="fig-stackHeap2" name="fig-stackHeap2"></a>
 <figure id="fig-stackHeap2">
-  <img src="stackHeap2.svg" alt="After executing the first two lines of code Figure 4.2." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/stackHeap2.svg" alt="After executing the first two lines of code Figure 4.2." width="800" />
   <figcaption><strong>Figure 4.3: </strong>After executing the first two lines of code Figure <a
 href="#fig-additionalCode">4.2</a>.</figcaption>
 </figure>
@@ -92,7 +92,7 @@ Names are ephemeral, momentary: they’re only used temporarily so we can get at
 
 <a id="fig-stackHeap3" name="fig-stackHeap3"></a>
 <figure id="fig-stackHeap3">
-  <img src="stackHeap3.svg" alt="Finally, after executing the rest of code Figure 4.2." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/stackHeap3.svg" alt="Finally, after executing the rest of code Figure 4.2." width="800" />
   <figcaption><strong>Figure 4.4: </strong>Finally, after executing the rest of code Figure <a
 href="#fig-additionalCode">4.2</a>.</figcaption>
 </figure>
@@ -159,7 +159,7 @@ First, let’s execute the first three lines of `main()` and “Freeze!” the 
 
 <a id="fig-bpStackHeap1" name="fig-bpStackHeap1"></a>
 <figure id="fig-bpStackHeap1">
-  <img src="bpStackHeap1.svg" alt="Memory contents after executing the first three lines of main()." />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/bpStackHeap1.svg" alt="Memory contents after executing the first three lines of main()." />
   <figcaption><strong>Figure 4.6: </strong>Memory contents after executing the first three lines of
 <code>main()</code>.</figcaption>
 </figure>
@@ -217,7 +217,7 @@ Freeze! The program’s memory now looks like Figure [4.7](#fig-bpStackHeap2). 
 
 <a id="fig-bpStackHeap2" name="fig-bpStackHeap2"></a>
 <figure id="fig-bpStackHeap2">
-  <img src="bpStackHeap2.svg" alt="Memory contents after calling the function and executing the first three lines of buildDaTeam()." />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/bpStackHeap2.svg" alt="Memory contents after calling the function and executing the first three lines of buildDaTeam()." />
   <figcaption><strong>Figure 4.7: </strong>Memory contents after calling the function and executing the first three
 lines of <code>buildDaTeam()</code>.</figcaption>
 </figure>
@@ -279,7 +279,7 @@ Stare closely at all those crazy arrows in Figure [4.8](#fig-bpStackHeap3) and 
 
 <a id="fig-bpStackHeap3" name="fig-bpStackHeap3"></a>
 <figure id="fig-bpStackHeap3">
-  <img src="bpStackHeap3.svg" alt="Memory after all the object creation done in buildDaTeam()." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/bpStackHeap3.svg" alt="Memory after all the object creation done in buildDaTeam()." width="800" />
   <figcaption><strong>Figure 4.8: </strong>Memory after all the object creation done in <code>buildDaTeam()</code>.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -306,7 +306,7 @@ The result is that the top stack frame gets vaporized, leaving `main()`’s stac
 
 <a id="fig-bpStackHeapFinal" name="fig-bpStackHeapFinal"></a>
 <figure id="fig-bpStackHeapFinal">
-  <img src="bpStackHeapFinal.svg" alt="What memory looks like when we reach the end of main()." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/bpStackHeapFinal.svg" alt="What memory looks like when we reach the end of main()." width="800" />
   <figcaption><strong>Figure 4.9: </strong>What memory looks like when we reach the end of <code>main()</code>.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -423,7 +423,7 @@ The specifics of the `.face()` algorithm aren’t important to understand. What 
 
 <a id="fig-pitcherStackHeap1" name="fig-pitcherStackHeap1"></a>
 <figure id="fig-pitcherStackHeap1">
-  <img src="pitcherStackHeap1.svg" alt="The baseball simulator’s memory immediately before executing the last line of main() (“bestOfAllTime.face(theSayHeyKid)”)." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/pitcherStackHeap1.svg" alt="The baseball simulator’s memory immediately before executing the last line of main() (“bestOfAllTime.face(theSayHeyKid)”)." width="800" />
   <figcaption><strong>Figure 4.13: </strong>The baseball simulator’s memory immediately before executing the
 <em>last</em> line of <code>main()</code>
 (“<code>bestOfAllTime.face(theSayHeyKid)</code>”).</figcaption>
@@ -434,7 +434,7 @@ And now for the moment we’ve all been waiting for: the first pitch of a new (f
 
 <a id="fig-pitcherStackHeap2" name="fig-pitcherStackHeap2"></a>
 <figure id="fig-pitcherStackHeap2">
-  <img src="pitcherStackHeap2.svg" alt="Memory while on the last line of .face()." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/pitcherStackHeap2.svg" alt="Memory while on the last line of .face()." width="800" />
   <figcaption><strong>Figure 4.14: </strong>Memory while on the last line of <code>.face()</code>.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -451,7 +451,7 @@ Don’t worry, Willie: maybe you’ll get one of your 660 lifetime home runs nex
 
 <a id="fig-pitcherStackHeapFinal" name="fig-pitcherStackHeapFinal"></a>
 <figure id="fig-pitcherStackHeapFinal">
-  <img src="pitcherStackHeapFinal.svg" alt="The final memory picture. Note the changed inst vars!" width="840" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/pitcherStackHeapFinal.svg" alt="The final memory picture. Note the changed inst vars!" width="840" />
   <figcaption><strong>Figure 4.15: </strong>The final memory picture. Note the changed inst vars!</figcaption>
 </figure>
 <p>&nbsp;</p>
