@@ -18,7 +18,7 @@ By the way, one flexible (yet slightly annoying IMO) aspect of UML is that it al
 
 <a id="fig-graceful" name="fig-graceful"></a>
 <figure id="fig-graceful">
-  <img src="graceful.svg" alt="Three equally valid ways to draw the Car class on a class diagram, depending on how much detail it makes sense to include." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/graceful.svg" alt="Three equally valid ways to draw the Car class on a class diagram, depending on how much detail it makes sense to include." width="800" />
   <figcaption><strong>Figure 6.1: </strong>Three equally valid ways to draw the <code>Car</code> class on a class
 diagram, depending on how much detail it makes sense to include.</figcaption>
 </figure>
@@ -34,7 +34,7 @@ Perhaps the most important bits of information on a class diagram are the **asso
 
 <a id="fig-assocArrows" name="fig-assocArrows"></a>
 <figure id="fig-assocArrows">
-  <img src="assocArrows.svg" alt="Diagrammatic elements for different association types." width="560" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/assocArrows.svg" alt="Diagrammatic elements for different association types." width="560" />
   <figcaption><strong>Figure 6.2: </strong>Diagrammatic elements for different association types.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -61,7 +61,7 @@ If you think about it, you’ll realize why the above two bullet points are actu
 
 <a id="fig-dependencyExamples" name="fig-dependencyExamples"></a>
 <figure id="fig-dependencyExamples">
-  <img src="dependencyAssoc.svg" alt="Examples of dependency associations." width="720" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/dependencyAssoc.svg" alt="Examples of dependency associations." width="720" />
   <figcaption><strong>Figure 6.3: </strong>Examples of dependency associations.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -126,7 +126,7 @@ For example, in the same application it would be quite sensible to say that “e
 
 <a id="fig-wrongRightHasA" name="fig-wrongRightHasA"></a>
 <figure id="fig-wrongRightHasA">
-  <img src="wrongRightHasA.svg" alt="The wrong, and right, way to visualize a “has-a” association in Java." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/wrongRightHasA.svg" alt="The wrong, and right, way to visualize a “has-a” association in Java." width="800" />
   <figcaption><strong>Figure 6.4: </strong>The wrong, and right, way to visualize a “has-a” association in Java.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -137,7 +137,7 @@ Another reason that the correct mental model of “has-a” is important is that
 
 <a id="fig-bidirectional" name="fig-bidirectional"></a>
 <figure id="fig-bidirectional">
-  <img src="bidirectional.svg" alt="A bidirectional “has-a,” depicted on a class diagram (left) and a memory diagram." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/bidirectional.svg" alt="A bidirectional “has-a,” depicted on a class diagram (left) and a memory diagram." width="800" />
   <figcaption><strong>Figure 6.5: </strong>A bidirectional “has-a,” depicted on a class diagram (left) and a memory
 diagram.</figcaption>
 </figure>
@@ -147,7 +147,7 @@ An example is the left-hand side of Figure [6.5](#fig-bidirectional). Here, our
 
 <a id="fig-wrongHasA" name="fig-wrongHasA"></a>
 <figure id="fig-wrongHasA">
-  <img src="wrongHasA.svg" alt="One incorrect way to model an instance variable. The “has-a” arrow already indicates that every Pizza has-a Topping: the extraneous topping entry in the Pizza class’s second box is redundant and incorrect." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/wrongHasA.svg" alt="One incorrect way to model an instance variable. The “has-a” arrow already indicates that every Pizza has-a Topping: the extraneous topping entry in the Pizza class’s second box is redundant and incorrect." width="800" />
   <figcaption><strong>Figure 6.6: </strong>One incorrect way to model an instance variable. The “has-a” arrow
 <em>already</em> indicates that every <code>Pizza</code> has-a
 <code>Topping</code>: the extraneous <code>topping</code> entry in the
@@ -215,7 +215,7 @@ This is frequently misinterpreted, so let me expand on that. The “exclusivity�
 
 <a id="fig-aggregationAssoc" name="fig-aggregationAssoc"></a>
 <figure id="fig-aggregationAssoc">
-  <img src="aggregationAssoc.svg" alt="Examples of aggregation associations." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/aggregationAssoc.svg" alt="Examples of aggregation associations." width="800" />
   <figcaption><strong>Figure 6.7: </strong>Examples of aggregation associations.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -240,7 +240,7 @@ The last association type we’ll cover, and the most tightly-binding between cl
 
 <a id="fig-compositionAssoc" name="fig-compositionAssoc"></a>
 <figure id="fig-compositionAssoc">
-  <img src="compositionAssoc.svg" alt="Examples of composition associations." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/compositionAssoc.svg" alt="Examples of composition associations." width="800" />
   <figcaption><strong>Figure 6.8: </strong>Examples of composition associations.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -271,7 +271,7 @@ Let’s start with the left-most example in Figure [6.9](#fig-multiplicity). Th
 
 <a id="fig-multiplicity" name="fig-multiplicity"></a>
 <figure id="fig-multiplicity">
-  <img src="multiplicity.svg" alt="Association annotations indicating multiplicity." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/multiplicity.svg" alt="Association annotations indicating multiplicity." width="800" />
   <figcaption><strong>Figure 6.9: </strong>Association annotations indicating multiplicity.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -316,7 +316,7 @@ Our last type of association annotation has to do with **roles**. Sometimes, a d
 
 <a id="fig-roles" name="fig-roles"></a>
 <figure id="fig-roles">
-  <img src="roles.svg" alt="Association annotations indicating roles." width="800" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/roles.svg" alt="Association annotations indicating roles." width="800" />
   <figcaption><strong>Figure 6.10: </strong>Association annotations indicating roles.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -449,7 +449,7 @@ Suppose a class diagram included the class in Figure [6.13](#fig-visAboutClasse
 
 <a id="fig-visAboutClasses" name="fig-visAboutClasses"></a>
 <figure id="fig-visAboutClasses">
-  <img src="visAboutClasses.svg" alt="A class whose components bear visibility annotations." width="640" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/visAboutClasses.svg" alt="A class whose components bear visibility annotations." width="640" />
   <figcaption><strong>Figure 6.13: </strong>A class whose components bear visibility annotations.</figcaption>
 </figure>
 <p>&nbsp;</p>
@@ -578,7 +578,7 @@ All right, let’s close this chapter with a small but still full-blown class di
 
 <a id="fig-fullClassDiag" name="fig-fullClassDiag"></a>
 <figure id="fig-fullClassDiag">
-  <img src="fullClassDiag.svg" alt="A full-blown class diagram. (The color is not part of UML; I only colored certain elements so I could refer to them in the text.)" width="840" />
+  <img src="https://github.com/jzeitz/blueprints/raw/master/fullClassDiag.svg" alt="A full-blown class diagram. (The color is not part of UML; I only colored certain elements so I could refer to them in the text.)" width="840" />
   <figcaption><strong>Figure 6.14: </strong>A full-blown class diagram. (The color is not part of UML; I only
 colored certain elements so I could refer to them in the text.)</figcaption>
 </figure>
