@@ -5,4 +5,4 @@ Blueprints: Creating, Describing, and Implementing Designs for Larger-Scale Soft
 Version 2.5.1
 
 By: Stephen Davies, PhD.
-University of Mary Washing
+University of Mary Washington
